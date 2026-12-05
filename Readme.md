@@ -9,4 +9,4 @@ A Python 3.7+ backend and command-line application for creating, tracking, and a
 1. Clone or extract the repository into a local directory.
 2. Open a terminal in the project folder and run:
    ```bash
-   python main.py
+   python main.py"# huh200-OOP-FP---Habit-Tracking-App-" 
